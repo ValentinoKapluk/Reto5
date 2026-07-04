@@ -1,0 +1,5 @@
+@media (min-width: 620px) {
+    footer {
+        justify-content: space-between;
+    };
+};
